@@ -60,7 +60,15 @@ These layouts are still being tested. If a room comes out wrong, please send wha
 
 ## Echea (Beta)
 
-Echea is the room-acoustics add-in of BIM Acoustics Studio, and this is its first Beta. It traces sound rays through a room straight from the Revit model and reports reverberation, clarity, speech intelligibility, level and spaciousness per seat and per frequency band. Its results are for trying rooms and reporting what you find, not yet for basing a design decision on. A 14-day free trial of Echea starts the first time it is opened on a PC, separate from System Designer's own trial. See the Echea Beta Quick Start for the details, and send what you find to support@bimacoustics.net.
+Echea is the room-acoustics add-in of BIM Acoustics Studio, now in Beta. It traces sound rays through a room straight from the Revit model and reports reverberation, clarity, speech intelligibility, level and spaciousness per seat and per frequency band. Its results are for trying rooms and reporting what you find, not yet for basing a design decision on. A 14-day free trial of Echea starts the first time it is opened on a PC, separate from System Designer's own trial. After it, Echea opens with the **Echea** plan, which includes Room Exchange, or with **BIM Acoustics Studio**. AVTools Suite Pro does not include Echea; its subscribers can try it free for 14 days like anyone else. See the Echea Beta Quick Start for the details, and send what you find to support@bimacoustics.net.
+
+### Updated in the current Beta installer (29 November 2026)
+
+- **STI follows IEC 60268-16:2020**, with the speech spectrum, auditory masking and the hearing threshold, and is marked *provisional* until the standard's constants built into Echea have been checked. A talker is set by vocal effort (Normal: 60 dB(A) at 1 m) and a loudspeaker run by its speech level at the seats (70 dB(A) by default). **Earlier builds overstated STI in noisy rooms:** if a project's STI was worked out with background noise switched on, run it again. Runs saved earlier show "previous method, re-run" for STI and ALcons.
+- **A talker source.** Echea's source family, **Echea Source**, is now a visible ball on a slim stand, placed on the floor or stage, with the sound starting 1500 mm above it. Two types: **Omni (measurement match)**, the same sound every way as a measurement's omni, and **Talker**, a human voice's directivity in the direction its arrow points (TH Köln sentence-averaged voice data, CC BY 4.0). **Place talker…** sits beside Place omni source… on the Sources tab.
+- **Scattering per octave band** where a material has it, with a Settings option to use one value per material for faster runs.
+- **Listen is a tab of the results**, with the run on show, the seat, and buttons to place listener seats and binaural mics.
+- **Fewer rays lost in inside corners**, where a beam meets a ceiling or a wall meets a floor.
 
 ## Installing
 
