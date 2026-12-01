@@ -62,7 +62,22 @@ These layouts are still being tested. If a room comes out wrong, please send wha
 
 Echea is the room-acoustics add-in of BIM Acoustics Studio, now in Beta. It traces sound rays through a room straight from the Revit model and reports reverberation, clarity, speech intelligibility, level and spaciousness per seat and per frequency band. Its results are for trying rooms and reporting what you find, not yet for basing a design decision on. A 14-day free trial of Echea starts the first time it is opened on a PC, separate from System Designer's own trial. After it, Echea opens with the **Echea** plan, which includes Room Exchange, or with **BIM Acoustics Studio**. AVTools Suite Pro does not include Echea; its subscribers can try it free for 14 days like anyone else. See the Echea Beta Quick Start for the details, and send what you find to support@bimacoustics.net.
 
-### Updated in the current Beta installer (29 November 2026)
+### Updated in the current Beta installer (1 December 2026)
+
+- **Runs with many loudspeakers are much quicker.** The number of rays is now for the whole run and is shared between the sources (at least 100,000 each), instead of every source getting the full count one after another. A room with 22 ceiling loudspeakers took 33 minutes before and under 3 minutes now; the results agree with the old way within the usual run-to-run scatter.
+- **A time estimate before tracing.** Echea times a short trial and estimates the run; above 5 minutes it asks before starting. While tracing, the progress window shows which source it is on and about how long is left.
+- **"More rays recommended."** Echea warns under the results when another set of rays could read a seat's T30 more than 5 % differently (one just-noticeable difference), or when too few rays reached a seat in its first 80 ms for C80, C50, D50 and LF to be steady. The Arrivals and Reflection histogram charts give the count of early ray crossings at the seat.
+- **Loudspeaker data files.** A family name with a revision mark (such as "_rev1") no longer matches unrelated data files. A loudspeaker without a data file says so when its Trace box is clicked, and how to choose the file.
+- **Charts.** On the Reverberation chart T30 is now a tick of its own, so T20 or EDT can be read on their own. The Spectrogram runs from dark blue (quiet) to red (loud) and has a **Colour range** to raise the floor or lower the top, so single reflections stand out.
+- **Saved runs are half the size and save in the background.** You can keep working while a run is saved; it joins the list when it is written. A run of 23 loudspeakers with 28 seats went from 3.2 GB and about 4½ minutes, with Revit held, to 1.6 GB and under a minute. Runs saved earlier still open.
+
+### Also in this installer: System Designer
+
+- **F1 help on every ribbon button**, opening its page on bimacoustics.net (System Designer, SpecTool, Room Exchange, Lucius, License Manager, Echea).
+- **No empty ribbon panels.** A panel with nothing for the installed build is hidden.
+- **When the license server can't be reached**, starting the trial and Validate Now say so plainly, with support@bimacoustics.net, instead of failing silently. The trial still starts on the computer and is recorded on the account the next time Validate Now reaches the server.
+
+### Earlier in the Beta (29 November 2026)
 
 - **STI follows IEC 60268-16:2020**, with the speech spectrum, auditory masking and the hearing threshold, and is marked *provisional* until the standard's constants built into Echea have been checked. A talker is set by vocal effort (Normal: 60 dB(A) at 1 m) and a loudspeaker run by its speech level at the seats (70 dB(A) by default). **Earlier builds overstated STI in noisy rooms:** if a project's STI was worked out with background noise switched on, run it again. Runs saved earlier show "previous method, re-run" for STI and ALcons.
 - **A talker source.** Echea's source family, **Echea Source**, is now a visible ball on a slim stand, placed on the floor or stage, with the sound starting 1500 mm above it. Two types: **Omni (measurement match)**, the same sound every way as a measurement's omni, and **Talker**, a human voice's directivity in the direction its arrow points (TH Köln sentence-averaged voice data, CC BY 4.0). **Place talker…** sits beside Place omni source… on the Sources tab.
