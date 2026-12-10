@@ -1,6 +1,8 @@
-# AVTools v3.2.0 — Release Notes
+# AVTools v3.2.1 — Release Notes
 
-Revit 2025, 2026 and 2027 · J. Stevens BIM Acoustics, LLC · November 2026
+Revit 2025, 2026 and 2027 · J. Stevens BIM Acoustics, LLC · December 2026
+
+**v3.2.1 (9 December 2026)** is v3.2.0 with the December updates to Echea and Room Exchange listed under "New in v3.2.1" below, and a fact sheet for IT administrators. System Designer itself is unchanged apart from its version number. It installs over v3.2.0.
 
 v3.2.0 brings **STI mapping**, **3D coverage maps** and a new loudspeaker layout for awkward rooms to **AVTools System Designer**, simpler and lighter EASE® 5 drawings to **Room Exchange**, and the first Beta of **Echea**, the room-acoustics add-in of BIM Acoustics Studio. One installer covers Revit 2025, 2026 and 2027.
 
@@ -62,7 +64,7 @@ These layouts are still being tested. If a room comes out wrong, please send wha
 
 Echea is the room-acoustics add-in of BIM Acoustics Studio, now in Beta. It traces sound rays through a room straight from the Revit model and reports reverberation, clarity, speech intelligibility, level and spaciousness per seat and per frequency band. Its results are for trying rooms and reporting what you find, not yet for basing a design decision on. A 14-day free trial of Echea starts the first time it is opened on a PC, separate from System Designer's own trial. After it, Echea opens with the **Echea** plan, which includes Room Exchange, or with **BIM Acoustics Studio**. AVTools Suite Pro does not include Echea; its subscribers can try it free for 14 days like anyone else. See the Echea Beta Quick Start for the details, and send what you find to support@bimacoustics.net.
 
-### Updated in the current Beta installer (9 December 2026)
+### New in v3.2.1 (9 December 2026)
 
 - **A wave solver for the low frequencies (new, off to start with).** Rays do not show room modes, the standing waves that shape a room's sound in the bass. With **Use the wave solver for the low frequencies** ticked in Settings, a wave simulation of the room runs after the rays and the two are joined at a crossover frequency (automatic: the room's Schroeder frequency, between 63 Hz and 1 kHz). An estimate of the time and memory shows before the run. Several loudspeakers add as sound pressures below the crossover, so they reinforce and cancel from seat to seat. This part is new: treat the lowest bands as a first look.
 - **Loudspeaker alignment in one place**, on the Processing tab: tick a reference loudspeaker, choose **Arrivals** in the chart list to see when each loudspeaker reaches the selected one's mic, and press **Align to reference**. An offset in milliseconds can be added. The Direct arrivals sub-tab and "Set delays to align at this seat" are gone.
@@ -74,7 +76,7 @@ Echea is the room-acoustics add-in of BIM Acoustics Studio, now in Beta. It trac
 - **The "Brain (experimental)" option of Listen has been taken out** for now.
 - **Fixed:** a seat could read a far too long T30 in the lowest bands of a long run; the note under the Summary grows to fit its text.
 
-### Also in this installer: Room Exchange and the guides
+### Also new in v3.2.1: Room Exchange and the guides
 
 - **Zip Support Files leaves model geometry out unless you choose it.** A new tick box on Options, **Include model geometry in support files**, is off to start with: the drawing and the room snapshot then stay out of the zip, and a `manifest.txt` inside lists what went in and what was left out.
 - **An organization can set that choice for every user and lock it**, for Room Exchange and Echea together, with the file `C:\ProgramData\JSBA\policy.json`. The fact sheet for IT administrators gives the text.
@@ -106,7 +108,7 @@ Echea is the room-acoustics add-in of BIM Acoustics Studio, now in Beta. It trac
 
 ## Installing
 
-- **Close Revit first.** v3.2.0 replaces an installed AVTools System Designer (v3.1.0 or earlier). Project state, licence activation, settings and EULA acceptance carry forward. No uninstall is needed first.
+- **Close Revit first.** v3.2.1 replaces an installed BIM Acoustics Studio or AVTools System Designer (v3.2.0 or earlier). Project state, licence activation, settings and EULA acceptance carry forward. No uninstall is needed first.
 - **Existing projects** open with a 2 dB iso-line step and no fill, exactly as before. Rooms of the kinds listed under "Loudspeaker layout" can get a different loudspeaker count and positions the next time **Refresh Calculations** is pressed.
 - **Internet.** Lucius and SpecTool need a connection; everything else works offline once the licence is activated.
 - Room Exchange's DWG export for EASE® 5 still needs AutoCAD on the same machine.

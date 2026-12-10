@@ -2,7 +2,27 @@
   "routes": [
     {
       "route": "/downloads/JSBA.AVTools-SystemDesigner_Revit2025-2027_v3.2.0.msi",
-      "redirect": "/downloads/BIM-Acoustics-Studio_Revit2025-2027_v3.2.0.msi",
+      "redirect": "/downloads/BIM-Acoustics-Studio_Revit2025-2027_v3.2.1.msi",
+      "statusCode": 301
+    },
+    {
+      "route": "/downloads/BIM-Acoustics-Studio_Revit2025-2027_v3.2.0.msi",
+      "redirect": "/downloads/BIM-Acoustics-Studio_Revit2025-2027_v3.2.1.msi",
+      "statusCode": 301
+    },
+    {
+      "route": "/downloads/AVTools System Designer v3.2.0 User Guide.pdf",
+      "redirect": "/downloads/AVTools%20System%20Designer%20v3.2.1%20User%20Guide.pdf",
+      "statusCode": 301
+    },
+    {
+      "route": "/downloads/Room Exchange v3.2.0 User Guide.pdf",
+      "redirect": "/downloads/Room%20Exchange%20v3.2.1%20User%20Guide.pdf",
+      "statusCode": 301
+    },
+    {
+      "route": "/downloads/AVTools System Designer v3.2.0 Release Notes.pdf",
+      "redirect": "/downloads/AVTools%20System%20Designer%20v3.2.1%20Release%20Notes.pdf",
       "statusCode": 301
     },
     {
