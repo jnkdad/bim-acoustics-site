@@ -1,6 +1,12 @@
 {
   "routes": [
     {
+      "route": "/latest.json",
+      "headers": {
+        "Cache-Control": "no-cache, no-store, must-revalidate"
+      }
+    },
+    {
       "route": "/downloads/JSBA.AVTools-SystemDesigner_Revit2025-2027_v3.2.0.msi",
       "redirect": "/downloads/BIM-Acoustics-Studio_Revit2025-2027_v3.2.0.msi",
       "statusCode": 301
