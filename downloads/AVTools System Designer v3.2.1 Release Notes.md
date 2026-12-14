@@ -2,7 +2,7 @@
 
 Revit 2025, 2026 and 2027 · J. Stevens BIM Acoustics, LLC · December 2026
 
-**v3.2.1 (9 December 2026)** is v3.2.0 with the December updates to Echea and Room Exchange listed under "New in v3.2.1" below, and a fact sheet for IT administrators. System Designer itself is unchanged apart from its version number. It installs over v3.2.0.
+**v3.2.1 (14 December 2026)** is v3.2.0 with the December updates to Echea and Room Exchange listed under "New in v3.2.1" below, a notice when a newer version is available, and a fact sheet for IT administrators. It installs over v3.2.0.
 
 v3.2.0 brings **STI mapping**, **3D coverage maps** and a new loudspeaker layout for awkward rooms to **AVTools System Designer**, simpler and lighter EASE® 5 drawings to **Room Exchange**, and the first Beta of **Echea**, the room-acoustics add-in of BIM Acoustics Studio. One installer covers Revit 2025, 2026 and 2027.
 
@@ -64,7 +64,7 @@ These layouts are still being tested. If a room comes out wrong, please send wha
 
 Echea is the room-acoustics add-in of BIM Acoustics Studio, now in Beta. It traces sound rays through a room straight from the Revit model and reports reverberation, clarity, speech intelligibility, level and spaciousness per seat and per frequency band. Its results are for trying rooms and reporting what you find, not yet for basing a design decision on. A 14-day free trial of Echea starts the first time it is opened on a PC, separate from System Designer's own trial. After it, Echea opens with the **Echea** plan, which includes Room Exchange, or with **BIM Acoustics Studio**. AVTools Suite Pro does not include Echea; its subscribers can try it free for 14 days like anyone else. See the Echea Beta Quick Start for the details, and send what you find to support@bimacoustics.net.
 
-### New in v3.2.1 (9 December 2026)
+### New in v3.2.1 (December 2026)
 
 - **A wave solver for the low frequencies (new, off to start with).** Rays do not show room modes, the standing waves that shape a room's sound in the bass. With **Use the wave solver for the low frequencies** ticked in Settings, a wave simulation of the room runs after the rays and the two are joined at a crossover frequency (automatic: the room's Schroeder frequency, between 63 Hz and 1 kHz). An estimate of the time and memory shows before the run. Several loudspeakers add as sound pressures below the crossover, so they reinforce and cancel from seat to seat. This part is new: treat the lowest bands as a first look.
 - **Loudspeaker alignment in one place**, on the Processing tab: tick a reference loudspeaker, choose **Arrivals** in the chart list to see when each loudspeaker reaches the selected one's mic, and press **Align to reference**. An offset in milliseconds can be added. The Direct arrivals sub-tab and "Set delays to align at this seat" are gone.
@@ -74,7 +74,16 @@ Echea is the room-acoustics add-in of BIM Acoustics Studio, now in Beta. It trac
 - **Make support files** (Settings, Support) writes one zip with the log and settings to send us. **Model geometry is left out unless you tick "Include model geometry in support files"**, and a `manifest.txt` in the zip lists what went in and what was left out.
 - **Analysis Initialize has been taken out.** Go through the tabs and press Run. The materials a surface starts with are picked as before.
 - **The "Brain (experimental)" option of Listen has been taken out** for now.
+- **Standing waves tab (new).** A run with the wave solver lists the standing waves it found below the crossover: frequency, peak height, how much the level differs from seat to seat, and roughly how long each rings. Click a row to see that wave as a map over the audience. Treat it as a first look.
+- **Helmholtz resonator family (new).** Echea loads a perforated-panel resonator you place on a wall or ceiling. Type a target frequency and the family works out the cavity depth; the wave solver reads it. Checked against the formula, not against a measured product.
+- **Map in model** (was Write to model) puts the map on show into the model in two views of its own, with a transparency setting.
+- **Files of this model** (Settings) sets a folder per model for saved runs, pictures, sound and video.
+- **Listen:** a burst of pink noise as a source, larger spectrograms with a readout under the mouse, a line that follows the sound, Response at the line, and Save pictures.
 - **Fixed:** a seat could read a far too long T30 in the lowest bands of a long run; the note under the Summary grows to fit its text.
+
+### Also new in v3.2.1: System Designer
+
+- **A notice when a newer version is available.** On the first Revit start of a day, the add-in reads one small file from www.bimacoustics.net. If a newer version is out, a small notice offers What's new, Download and Remind me later. No licence, user, machine or project information is sent, and nothing is downloaded or installed. An organization can switch the check off with `"UpdateCheck": "off"` in `C:\ProgramData\JSBA\policy.json`; the fact sheet for IT administrators gives the text.
 
 ### Also new in v3.2.1: Room Exchange and the guides
 
