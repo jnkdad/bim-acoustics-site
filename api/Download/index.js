@@ -10,7 +10,7 @@
 const FILES = {
   "v121":     "JSBA.AVTools-SystemDesigner_Revit2022-2024_v1.2.1.zip",
   // v3.2.0: BIM Acoustics Studio, one signed MSI for Revit 2025, 2026 and 2027 (renamed 2026-11-23 from JSBA.AVTools-SystemDesigner_Revit2025-2027_v3.2.0.msi). AVTools System Designer 3.2.0
-  // (Room Exchange, SpecTool, Lucius, License Manager) and Echea (Beta); five PDF guides inside the MSI.
+  // (Room Exchange, SpecTool, Lucius, License Manager) and Echea; five PDF guides inside the MSI.
   // v3.2.1 (2026-12-09): v3.2.0 with the December Echea and Room Exchange updates, under a new number so it is not
   // taken for the 3.2.0 download of 1 December. The v320 key resolves to it too.
   // v3.2.2 (current since December 2026): Echea out of Beta, corrected formula texts, clearer transcript question. Older keys resolve to it.
