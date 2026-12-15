@@ -57,12 +57,15 @@
               <li><b>Per seat and per frequency band:</b> reverberation (EDT, T20, T30), clarity (C50, C80, D50), speech intelligibility (STI, ALcons), level (direct level, direct-to-reverberant ratio, sound strength G) and spaciousness (LF, LFC, IACC).</li>
               <li><b>Rooms straight from Revit</b>, including rooms in linked models and Room Exchange Custom Perimeters. Several rooms ticked together are read as one space, with a 3D preview coloured by material.</li>
               <li><b>Sources and receivers:</b> an omnidirectional source where the talker stands, or the model's loudspeakers with CLF or EASE&reg; loudspeaker data; picked seats and points, listener seats, a binaural listener, and audience areas drawn over the seating. Gain, EQ and delay per loudspeaker group.</li>
-              <li><b>See the sound:</b> the reflections arriving at a seat as a &ldquo;hedgehog&rdquo;, single reflection paths, and an animation of the sound spreading through the room that can be saved as a video. Maps over the audience or the room's surfaces, drawn in a Revit 3D view or written to the model.</li>
+              <li><b>See the sound:</b> the reflections arriving at a seat as a &ldquo;hedgehog&rdquo;, single reflection paths, and an animation of the sound spreading through the room that can be saved as a video. Maps over the audience, drawn in a Revit 3D view or kept in the model with <b>Map in model</b> (a plan and a 3D view of their own, with a transparency setting); maps over the room's walls, floors and ceilings in Echea's own window.</li>
+              <li><b>The low frequencies</b> (new in v3.2.1, off to start with): a wave solver runs after the rays and joins them at a crossover, so room modes show in the bass. The <b>Standing waves</b> tab lists each one it finds below the crossover (frequency, peak, how much the level changes from seat to seat, roughly how long it rings), and a click shows that wave as a map over the audience. A first look at the bass, not a measurement.</li>
+              <li><b>Helmholtz resonators</b> (new in v3.2.1): a perforated-panel resonator family to place on a wall or ceiling. Type the frequency to treat and the family works out the cavity depth; the wave solver takes it into account. Checked against the textbook formula, not against a measured product.</li>
+              <li><b>Loudspeaker alignment in one place:</b> on the Processing tab, see when each loudspeaker arrives at a seat and set the delays to a reference loudspeaker in one click, with an offset if you want one.</li>
               <li><b>Runs:</b> save a run and reopen it without tracing again, compare runs, export tables as CSV, and export the room as DXF or DWG. A Sabine, Eyring and Arau-Puchades check runs before tracing.</li>
-              <li><b>Listen</b> to a clip as it would sound at a seat, for one or two ears. This is the least finished part of the Beta.</li>
+              <li><b>Listen</b> to a clap, a burst of pink noise or your own dry recording as it would sound at a seat, for one or two ears. Each sound is drawn as a spectrogram; compare a saved run and the two spectrograms share one time axis and one colour scale, with the time, frequency and level read under the mouse, the response at any moment, the difference A minus B, and Save pictures. This is the least finished part of the Beta.</li>
             </ul>
             <div style="font-size:14px; line-height:1.6; margin-top:12px; color:#cfd6df;">
-              <b style="color:#f0f4f8;">This is a Beta.</b> Echea has been checked against a reference in two rooms only: a church compared with EASE&reg; 5 AURA, where EDT, T30, C80, D50, G and STI agree closely, and a measured auditorium from a public benchmark, where T30 came out about 12 percent longer than measured and C80 within about 1 dB. Other kinds of room have not been compared. IACC uses a simple model of the head, so its figures are for comparing seats and runs. Listen has not been checked by ear. Use Echea's results for trying rooms and reporting what you find, not yet for basing a design decision on, and send your findings to <a class="link" href="mailto:support@bimacoustics.net?subject=Echea%20Beta">support@bimacoustics.net</a>.
+              <b style="color:#f0f4f8;">This is a Beta.</b> Echea has been checked against a reference in two rooms only: a church compared with EASE&reg; 5 AURA, where EDT, T30, C80, D50, G and STI agree closely, and a measured auditorium from a public benchmark, where T30 came out about 12 percent longer than measured and C80 within about 1 dB. Other kinds of room have not been compared, and the wave solver's results have not yet been compared with a measured room. IACC uses a simple model of the head, so its figures are for comparing seats and runs. Listen has not been checked by ear. Use Echea's results for trying rooms and reporting what you find, not yet for basing a design decision on, and send your findings to <a class="link" href="mailto:support@bimacoustics.net?subject=Echea%20Beta">support@bimacoustics.net</a>.
             </div>
             <div style="font-size:14px; line-height:1.6; margin-top:10px; color:#cfd6df;">
               Echea installs with AVTools System Designer v3.2.1 from the same installer (Revit 2025, 2026 and 2027). Echea needs no special hardware: its optional wave solver uses the graphics card when it can and the processor otherwise. A <b>14-day free trial</b> of Echea starts the first time it is opened on a PC, separate from System Designer's own trial. After the trial, Echea is available on the <a class="link" href="#studio">Echea plan</a>, which includes Room Exchange, or in BIM Acoustics Studio. <i>The name:</i> echea (Greek, &ldquo;sounders&rdquo;) were the bronze vessels the Roman architect Vitruvius describes in ancient theatres, set among the seats and tuned to ring with the performers' voices.
@@ -72,6 +75,59 @@
               <a class="btn" href="/downloads/Echea%20Beta%20Quick%20Start.pdf" target="_blank" rel="noopener">Echea Beta Quick Start (PDF)</a>
             </div>
           </div>
+
+          <!-- ================= ECHEA GALLERY (v3.2.1) =================
+               DRAFT 2026-12-14: Jerrold's screenshots of 2026-12-13/14 (RoomExchange tests\Screencaps), made with
+               make_echea_shots.py: /assets/screenshots/full/<name>.png (1600 wide) and /thumb/<name>.png (640 wide). -->
+          <section class="spectool-gallery" id="echea-gallery" style="margin:4px 0 22px 0;">
+            <h2 class="matrix-title">Echea in action</h2>
+            <p class="matrix-sub">From Echea v3.2.1. Results are predictions. Click any screenshot to enlarge.</p>
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:14px; margin-top:16px;">
+
+              <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(220,223,228,0.20); border-radius:10px; overflow:hidden;">
+                <a href="/assets/screenshots/full/echea-reverberation.png" target="_blank" rel="noopener" style="display:block; line-height:0;">
+                  <img src="/assets/screenshots/thumb/echea-reverberation.png" alt="Echea Graphs tab: reverberation time per third-octave band at each seat of a theater, with the target range shaded" style="width:100%; height:200px; object-fit:cover; display:block;">
+                </a>
+                <div style="padding:10px 12px 12px 12px;">
+                  <div style="font-size:10px; color:#c48b00; font-weight:700; letter-spacing:0.6px; text-transform:uppercase; margin-bottom:3px;">Reverberation</div>
+                  <div style="font-size:13px; line-height:1.45; color:#cfd6df;">T30 per third-octave band at each seat of a high school theater, with the room's target range shaded and the modulation transfer index by band (dashed). The lowest bands come from the wave solver (Beta).</div>
+                </div>
+              </div>
+
+              <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(220,223,228,0.20); border-radius:10px; overflow:hidden;">
+                <a href="/assets/screenshots/full/echea-decay.png" target="_blank" rel="noopener" style="display:block; line-height:0;">
+                  <img src="/assets/screenshots/thumb/echea-decay.png" alt="Echea energy-time curve at one seat with Schroeder decay and reverberant field" style="width:100%; height:200px; object-fit:cover; display:block;">
+                </a>
+                <div style="padding:10px 12px 12px 12px;">
+                  <div style="font-size:10px; color:#c48b00; font-weight:700; letter-spacing:0.6px; text-transform:uppercase; margin-bottom:3px;">Decay at a seat</div>
+                  <div style="font-size:13px; line-height:1.45; color:#cfd6df;">The energy-time curve at one seat at 2 kHz: impulse response, Schroeder decay and reverberant field, with a late peak marked 7 dB above the field, 56 ms after the first arrival.</div>
+                </div>
+              </div>
+
+              <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(220,223,228,0.20); border-radius:10px; overflow:hidden;">
+                <a href="/assets/screenshots/full/echea-surface-map.png" target="_blank" rel="noopener" style="display:block; line-height:0;">
+                  <img src="/assets/screenshots/thumb/echea-surface-map.png" alt="Direct sound level mapped onto the walls, floors and ceilings of a theater in Echea's own window" style="width:100%; height:200px; object-fit:cover; display:block;">
+                </a>
+                <div style="padding:10px 12px 12px 12px;">
+                  <div style="font-size:10px; color:#c48b00; font-weight:700; letter-spacing:0.6px; text-transform:uppercase; margin-bottom:3px;">Map on the room</div>
+                  <div style="font-size:13px; line-height:1.45; color:#cfd6df;">Direct sound level (speech band) on the walls, floors and ceilings of the same theater, in Echea's own window. Grey faces get no direct sound; point at a face to read its value.</div>
+                </div>
+              </div>
+
+              <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(220,223,228,0.20); border-radius:10px; overflow:hidden;">
+                <a href="/assets/screenshots/full/echea-listen.png" target="_blank" rel="noopener" style="display:block; line-height:0;">
+                  <img src="/assets/screenshots/thumb/echea-listen.png" alt="Listen tab with two spectrograms, run A and run B" style="width:100%; height:200px; object-fit:cover; display:block;">
+                </a>
+                <div style="padding:10px 12px 12px 12px;">
+                  <div style="font-size:10px; color:#c48b00; font-weight:700; letter-spacing:0.6px; text-transform:uppercase; margin-bottom:3px;">Listen</div>
+                  <div style="font-size:13px; line-height:1.45; color:#cfd6df;">Pink noise at the mix position of a cafeteria in two runs, a ceiling cloud in gypsum board (A) and in acoustic tile (B): two spectrograms on one time axis and one colour scale.</div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
 
           <!-- ================= ROOM EXCHANGE HERO (v3.0.0) ================= -->
           <div class="release-banner" style="padding:24px 26px;">
