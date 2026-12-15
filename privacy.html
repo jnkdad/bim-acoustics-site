@@ -10,67 +10,159 @@
 
   <div style="max-width: 800px; margin: 60px auto; padding: 20px;">
     <h1>Privacy Policy</h1>
-    <p><strong>Last updated:</strong> February 2026</p>
+    <p><strong>Last updated:</strong> December 2026</p>
 
     <p>
-      J. Stevens BIM Acoustics LLC ("BIM Acoustics") develops professional
-      BIM-based software tools for Autodesk Revit, including AVTools System Designer.
+      This policy covers the website www.bimacoustics.net and BIM Acoustics Studio, the add-ins for Autodesk Revit made by
+      J. Stevens BIM Acoustics LLC ("BIM Acoustics", "we"): AVTools System Designer, Room Exchange, Echea, SpecTool,
+      Lucius and License Manager. It says what we collect, why, who else handles it, how long we keep it, and how you can
+      have it deleted.
     </p>
 
-    <h2>Information We Collect</h2>
-    <p>
-      Our website and software do not collect personal information for advertising purposes.
-    </p>
-    <p>
-      If you enter an email address within an application to validate a license,
-      that email address is used solely for licensing validation and customer support.
-    </p>
-
-    <h2>License Validation</h2>
-    <p>License validation may transmit:</p>
+    <h2>In short</h2>
     <ul>
-      <li>Email address entered for activation</li>
-      <li>Application version and product identifier</li>
-      <li>Timestamp of validation request</li>
+      <li>We do not sell or rent personal information, and the add-ins carry no advertising and no usage tracking.</li>
+      <li>Your Revit model stays on your computer. Room Exchange and Echea send nothing over the network.</li>
+      <li>Licensing sends your name, email, company and a computer identifier.</li>
+      <li>Lucius, our AI assistant, sends what you ask, and project facts needed to answer, to an AI provider.</li>
+      <li>We keep a copy of a Lucius conversation only if you say yes. You can change your mind at any time.</li>
     </ul>
 
-    <h2>Logs and Diagnostics</h2>
+    <h2>Registration and licensing</h2>
+    <p>When you register, start a System Designer trial or validate a license, the add-in sends our license server:</p>
+    <ul>
+      <li>the name, email address and company you typed in the registration form</li>
+      <li>the product, the add-in version and the Revit version</li>
+      <li>a computer identifier: a one-way code (SHA-256 hash) made from the Windows machine identifier and the Windows
+        user name. Those two values themselves are not sent.</li>
+    </ul>
     <p>
-      If you voluntarily submit logs or error reports, those logs may contain
-      technical information such as Revit version, add-in version, and error messages.
+      We keep these with your plan and its dates. We use them to run your license, to limit it to the number of computers
+      your plan allows, to prevent repeated trials, and to support you. No project data is sent.
     </p>
 
-    <h2>Payment Processing</h2>
+    <h2>Lucius, the AI assistant in Revit</h2>
+    <p>Lucius sends something only when you use it. A question goes to our server, which passes it to the AI provider. It can include:</p>
+    <ul>
+      <li>what you type or attach, and the earlier messages of the conversation</li>
+      <li>project facts looked up to answer you, such as project information, room names and numbers, surfaces, materials and loudspeaker details</li>
+      <li>the result and log lines of your last Room Exchange export, when you ask about it</li>
+      <li>your recorded speech, when you use voice, so that it can be turned into text</li>
+    </ul>
     <p>
-      Subscription payments are processed through third-party providers (e.g., Stripe).
-      BIM Acoustics does not store full payment card information.
+      The Revit file, drawings and 3D geometry are not sent. In what Lucius looks up by itself, the model's name is replaced
+      with a short code. What you type or attach is sent as it is, so do not include anything you are not allowed to share.
     </p>
 
-    <h2>Data Sharing</h2>
+    <h2>Lucius transcripts: your choice</h2>
     <p>
-      We do not sell or rent personal information. Information is shared only
-      as necessary to provide licensing, payment processing, or support services.
+      The first time you open Lucius in Revit we ask whether we may keep transcripts to improve it. The default is No. If you
+      say no, Lucius works the same and we do not store the conversation.
+    </p>
+    <p>
+      If you say yes, we store the conversation, including any project facts in it, with the date and a session number. We do
+      not add your name or email address. Up to version 3.2.1 the transcript also carries the name of the open Revit model;
+      later versions send a short code instead.
+    </p>
+    <p>
+      <strong>To withdraw your consent,</strong> clear the transcript tick box in the Lucius window or on System Designer's
+      About tab. Nothing more is stored from then on. To have earlier transcripts deleted, write to us (see "Your choices").
+    </p>
+    <p>
+      The Lucius chat on our website asks the same question. Your answer and a random session number are kept in your browser;
+      clear this site's data in your browser to be asked again.
     </p>
 
-    <h2>Data Retention</h2>
+    <h2>SpecTool</h2>
     <p>
-      Licensing and support records are retained only as long as necessary to
-      provide services and comply with legal or accounting obligations.
+      When you ask SpecTool to find or read a datasheet or to draft specification text, the product details, the datasheet
+      and the text involved are sent through our server to the AI provider. A datasheet is downloaded from the address where it was found.
+    </p>
+
+    <h2>Other connections the add-ins make</h2>
+    <ul>
+      <li>System Designer checks our materials server for a newer materials list. It sends the language only. If you ask for a
+        language we do not have, it sends that language, your region setting and a random number made on your computer, so that we
+        can count requests.</li>
+      <li>Once a day the add-in reads a small file on our website to see whether a newer version exists. It sends no license,
+        user or project information.</li>
+    </ul>
+    <p>As with any internet connection, the server receives your IP address.</p>
+
+    <h2>Support files</h2>
+    <p>
+      Logs and support files stay on your computer unless you send them to us. They can contain the model's name, room names
+      and numbers, versions and error messages, and model geometry if you choose to include it. We use them to solve your problem.
+    </p>
+
+    <h2>Website</h2>
+    <ul>
+      <li><strong>Download form and mailing list:</strong> your name, email address and company (optional) are added to our mailing
+        list. Every mailing has an unsubscribe link.</li>
+      <li><strong>Downloads:</strong> we log the file, the time, the IP address, the country and the browser type, to count downloads and
+        prevent misuse.</li>
+      <li><strong>Review form:</strong> we receive what you fill in.</li>
+    </ul>
+
+    <h2>Payments</h2>
+    <p>
+      Payments are handled by Stripe on Stripe's own pages. We receive your email address, your plan and its payment status. We never
+      see or store your full card number.
+    </p>
+
+    <h2>Who else handles your information</h2>
+    <p>We share information only with the companies that provide these services for us:</p>
+    <ul>
+      <li>Microsoft Azure: hosting of our servers and website</li>
+      <li>Cloudflare: network protection and delivery</li>
+      <li>Anthropic: answers by Lucius in Revit and by SpecTool</li>
+      <li>OpenAI: Lucius on the website, and speech for Lucius in Revit</li>
+      <li>Stripe: payments</li>
+      <li>Mailchimp (Intuit): mailing list</li>
+      <li>Formspree: website forms</li>
+    </ul>
+    <p>
+      We require the companies that handle personal information for us to give it the same or equal protection as this policy.
+      We may also disclose information when the law requires it. These companies and our servers may process information in the
+      United States and in other countries.
+    </p>
+
+    <h2>How long we keep it</h2>
+    <ul>
+      <li>License records: while you have a license or trial and afterwards as long as needed to prevent repeated trials and to
+        meet legal and accounting duties.</li>
+      <li>Transcripts you agreed to: until they are no longer needed to improve Lucius, or until you ask us to delete them.</li>
+      <li>Support files: until your question is closed and no longer needed for follow-up.</li>
+      <li>Mailing list: until you unsubscribe.</li>
+    </ul>
+
+    <h2>Your choices</h2>
+    <p>
+      You can ask us for a copy of your personal information, to correct it or to delete it, and you can withdraw any consent you
+      gave. Write to <a href="mailto:support@bimacoustics.net">support@bimacoustics.net</a>. We answer within 30 days. We may
+      need to keep what the law requires, and deleting your license record ends your license.
+    </p>
+    <p>
+      Transcripts are not stored under your name. To have them deleted, tell us about when you used Lucius and what you asked,
+      or the name of the model, so that we can find them.
     </p>
 
     <h2>Security</h2>
     <p>
-      We use reasonable administrative and technical safeguards to protect
-      information associated with licensing and support.
+      Current versions of the add-ins connect to our servers over encrypted connections (HTTPS), and access to our servers is
+      restricted. No system is perfectly secure.
     </p>
 
-    <h2>Contact Information</h2>
+    <h2>Changes</h2>
+    <p>When we change this policy we publish it here with a new date.</p>
+
+    <h2>Contact</h2>
     <p>
       J. Stevens BIM Acoustics LLC<br>
       411 Forest Acres Cir.<br>
-      Walhalla, SC 29691<br>
-      Email: j.stevens@bimacoustics.net<br>
-      Website: https://bimacoustics.net
+      Walhalla, SC 29691, USA<br>
+      Email: <a href="mailto:support@bimacoustics.net">support@bimacoustics.net</a><br>
+      Website: https://www.bimacoustics.net
     </p>
 
   </div>
