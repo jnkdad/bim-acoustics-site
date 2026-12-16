@@ -2,11 +2,13 @@
 
 Revit 2025, 2026 and 2027 · J. Stevens BIM Acoustics, LLC · December 2026
 
-**v3.2.2** takes the Beta label off Echea, corrects the formulas shown on System Designer's About tab and given by Lucius, and makes the privacy wording clearer. The calculations are the same as in v3.2.1, so your results do not change. It installs over v3.2.1 or earlier.
+**v3.2.2** takes the Beta label off Echea, corrects the formulas shown on System Designer's About tab and given by Lucius, and makes the privacy wording clearer. System Designer's calculations are the same as in v3.2.1, so its results do not change. In Echea, Total SPL and D/R maps are corrected (see below). It installs over v3.2.1 or earlier.
 
 ## Echea
 
 - **No longer Beta.** The Beta label is gone from Echea and from its wave solver. Echea is for trying and comparing designs inside Revit; its results are predictions, and a final design should be validated in a specialist tool. STI is still marked *provisional* and Listen is still a preview.
+- **Total SPL and D/R maps corrected** for loudspeakers in third-octave runs, where Total SPL read 4.8 dB too high. Seat results are unchanged. If you use such a map from an earlier version or an earlier v3.2.2 download, run it again.
+- **The Echea button now opens a new window** if the old one was lost.
 - **Plans have not changed.** Echea opens with the **Echea** plan, which includes Room Exchange, or with **BIM Acoustics Studio**. The 14-day free trial is still there. AVTools Suite Pro does not include Echea.
 - **Tooltips** on the controls you work with. Rest the mouse on one to see what it does.
 - **A fuller About page:** how the wave solver, Listen, the automatic EQ and the sound sources work.
